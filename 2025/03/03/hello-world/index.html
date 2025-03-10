@@ -177,13 +177,6 @@
             </span>
 
           
-            <span id="/2025/03/03/hello-world/" class="post-meta-item leancloud_visitors" data-flag-title="Hello World" title="Views">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-eye"></i>
-              </span>
-              <span class="post-meta-item-text">Views: </span>
-              <span class="leancloud-visitors-count"></span>
-            </span>
   
   <span class="post-meta-item">
     
@@ -407,17 +400,17 @@ NexT.utils.loadComments(document.querySelector('#valine-comments'), () => {
       el         : '#valine-comments',
       verify     : false,
       notify     : false,
-      appId      : 'jA46I6kgzzjQpEsbUeYnC0OH-MdYXbMMI# Your leancloud application appid',
-      appKey     : 'FEkjIvK7TDnrydJTQn5ReMgh# Your leancloud application appkey',
+      appId      : 'jA46I6kgzzjQpEsbUeYnC0OH-MdYXbMMI',
+      appKey     : 'FEkjIvK7TDnrydJTQn5ReMgh',
       placeholder: "lgh",
       avatar     : 'mm',
       meta       : guest,
       pageSize   : '10' || 10,
-      visitor    : true,
-      lang       : 'zh-cn# Language, available values,en, zh-cn' || 'zh-cn',
+      visitor    : false,
+      lang       : 'zh-cn' || 'zh-cn',
       path       : location.pathname,
       recordIP   : false,
-      serverURLs : 'https://ja46i6kg.api.lncldglobal.com# When the custom domain name is enabled, fill it in here (it will be detected automatically by default, no need to fill in)'
+      serverURLs : ''
     });
   }, window.Valine);
 });
